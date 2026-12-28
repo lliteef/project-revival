@@ -8,6 +8,20 @@
       "when": 1798472754108,
       "tag": "0000_create_polytech_assistant",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798473016260,
+      "tag": "0001_make_ratings_aggregate_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798473063212,
+      "tag": "0002_limit_public_feedback_columns",
+      "breakpoints": true
     }
   ]
 }

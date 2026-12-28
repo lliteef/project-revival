@@ -45,6 +45,13 @@ export type Database = {
             foreignKeyName: "feedback_question_id_fkey"
             columns: ["question_id"]
             isOneToOne: false
+            referencedRelation: "question_ratings"
+            referencedColumns: ["question_id"]
+          },
+          {
+            foreignKeyName: "feedback_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
             referencedRelation: "questions"
             referencedColumns: ["id"]
           },
@@ -102,7 +109,15 @@ export type Database = {
       }
     }
     Views: {
-      [_ in never]: never
+      question_ratings: {
+        Row: {
+          down_count: number | null
+          question_id: string | null
+          up_count: number | null
+        }
+        ComputedFields: never
+        Relationships: []
+      }
     }
     Functions: {
       get_question_ratings: {

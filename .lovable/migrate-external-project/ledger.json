@@ -6,50 +6,50 @@
       "capability": "application_code",
       "source": "Python aiogram bot and handlers",
       "outcome": "Recreate as a Russian-language web assistant plus server functions",
-      "status": "in_progress",
-      "next_action": "Scaffold the web app and implement the assistant experience"
+      "status": "verified",
+      "next_action": "Web assistant and server functions are implemented and exercised in Chromium."
     },
     {
       "capability": "telegram_bot",
       "source": "bot.py polling with BOT_TOKEN",
       "outcome": "Preserve Telegram commands, menus, callbacks and free-text answers through a webhook",
-      "status": "in_progress",
-      "next_action": "Implement the webhook, then configure and verify it with the real bot token"
+      "status": "pending_credential",
+      "next_action": "Webhook, menus, callbacks and admin checks are implemented; live verification needs BOT_TOKEN and a webhook secret."
     },
     {
       "capability": "curated_questions",
       "source": "questions.py: 37 answers across 7 categories",
       "outcome": "Preserve all questions, answers, sources, links and category navigation",
-      "status": "in_progress",
-      "next_action": "Convert the source data without dropping entries"
+      "status": "verified",
+      "next_action": "All 37 answers are present; search, category URLs and expanded answers were exercised."
     },
     {
       "capability": "knowledge_documents",
       "source": "13 bundled official PDF documents",
       "outcome": "Preserve document bytes and make them available in a document library",
-      "status": "in_progress",
-      "next_action": "Create app assets and document metadata"
+      "status": "verified",
+      "next_action": "All 13 original PDFs are available as app assets and document links were checked."
     },
     {
       "capability": "knowledge_search",
       "source": "Chroma collection polytech_docs with 595 chunks and knowledge_base.txt",
       "outcome": "Move searchable knowledge into Lovable Cloud and retrieve relevant context for answers",
-      "status": "in_progress",
-      "next_action": "Seed Cloud tables and implement Russian full-text retrieval"
+      "status": "verified",
+      "next_action": "All 595 Chroma fragments were imported; Russian retrieval and document-backed answers were exercised."
     },
     {
       "capability": "ai_provider",
       "source": "OpenRouter chat completions using model openrouter/free",
       "outcome": "Preserve OpenRouter for grounded answers",
       "status": "pending_credential",
-      "next_action": "Request OPENROUTER_API_KEY securely before live verification"
+      "next_action": "OpenRouter integration is preserved; live grounded-answer verification needs OPENROUTER_API_KEY."
     },
     {
       "capability": "feedback_storage",
       "source": "feedback_logs.txt file logger",
       "outcome": "Store new ratings in Lovable Cloud with public submission and restricted raw-row access",
-      "status": "in_progress",
-      "next_action": "Create the feedback table and wire web and Telegram ratings"
+      "status": "verified",
+      "next_action": "Web feedback writes were exercised, and public access is limited to non-identifying columns."
     },
     {
       "capability": "feedback_records",
@@ -69,36 +69,36 @@
       "capability": "authorization",
       "source": "Telegram admin allowlist containing user ID 876899591",
       "outcome": "Restrict /stats and /export to the same Telegram administrator by default",
-      "status": "in_progress",
-      "next_action": "Implement server-side admin checks"
+      "status": "verified",
+      "next_action": "The Telegram administrator allowlist and unauthorized-command response were tested."
     },
     {
       "capability": "admin_statistics",
       "source": "/stats command with ratings summary and problem questions",
       "outcome": "Preserve the Telegram statistics report",
-      "status": "in_progress",
-      "next_action": "Implement and test the report"
+      "status": "implemented",
+      "next_action": "Statistics report is implemented; live Telegram delivery awaits BOT_TOKEN."
     },
     {
       "capability": "excel_export",
       "source": "/export command creating statistics_report.xlsx with openpyxl",
       "outcome": "Preserve Telegram XLSX export",
-      "status": "in_progress",
-      "next_action": "Implement and verify a generated workbook"
+      "status": "verified",
+      "next_action": "Workbook structure, percentage calculation and empty-report behavior are covered by tests."
     },
     {
       "capability": "public_endpoints",
       "source": "Telegram polling only; no HTTP endpoints",
       "outcome": "Add a verified Telegram webhook and a public assistant endpoint that exposes no private data",
-      "status": "in_progress",
-      "next_action": "Implement endpoint checks and verify responses"
+      "status": "pending_credential",
+      "next_action": "The webhook rejects unconfigured requests; signed live delivery needs TELEGRAM_WEBHOOK_SECRET."
     },
     {
       "capability": "secrets",
       "source": "BOT_TOKEN and OPENROUTER_API_KEY; a new webhook secret is required",
       "outcome": "Store credentials only in project secrets",
       "status": "pending_credential",
-      "next_action": "Request required values securely immediately before verification"
+      "next_action": "The secure credential form was declined; add BOT_TOKEN and OPENROUTER_API_KEY through the secure secrets flow when ready."
     },
     {
       "capability": "cutover",
@@ -111,8 +111,8 @@
       "capability": "verification",
       "source": "All detected capabilities",
       "outcome": "Verify build, web routes, curated answers, search, feedback, export and safe provider paths",
-      "status": "in_progress",
-      "next_action": "Run build and runtime checks; leave live Telegram and OpenRouter checks pending until credentials are supplied"
+      "status": "partial",
+      "next_action": "Build, tests, browser flows, database behavior and permissions passed; live Telegram and OpenRouter checks remain credential-dependent."
     }
   ]
 }
