@@ -33,7 +33,7 @@ export function FeedbackButtons({ questionId, upCount = 0, downCount = 0 }: Feed
           aria-label="Ответ помог"
           disabled={voted !== null || mutation.isPending}
           onClick={() => mutation.mutate("up")}
-          className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors hover:bg-accent disabled:cursor-default disabled:opacity-60"
+          className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors hover:bg-accent hover:text-accent-foreground disabled:cursor-default disabled:opacity-60"
         >
           <ThumbsUp className="size-3.5" /> {counts.up}
         </button>
