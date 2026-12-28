@@ -1,0 +1,118 @@
+{
+  "source": "AIAMosPolBot-main.zip",
+  "target": "TanStack Start web app with Lovable Cloud and Telegram webhook",
+  "capabilities": [
+    {
+      "capability": "application_code",
+      "source": "Python aiogram bot and handlers",
+      "outcome": "Recreate as a Russian-language web assistant plus server functions",
+      "status": "in_progress",
+      "next_action": "Scaffold the web app and implement the assistant experience"
+    },
+    {
+      "capability": "telegram_bot",
+      "source": "bot.py polling with BOT_TOKEN",
+      "outcome": "Preserve Telegram commands, menus, callbacks and free-text answers through a webhook",
+      "status": "in_progress",
+      "next_action": "Implement the webhook, then configure and verify it with the real bot token"
+    },
+    {
+      "capability": "curated_questions",
+      "source": "questions.py: 37 answers across 7 categories",
+      "outcome": "Preserve all questions, answers, sources, links and category navigation",
+      "status": "in_progress",
+      "next_action": "Convert the source data without dropping entries"
+    },
+    {
+      "capability": "knowledge_documents",
+      "source": "13 bundled official PDF documents",
+      "outcome": "Preserve document bytes and make them available in a document library",
+      "status": "in_progress",
+      "next_action": "Create app assets and document metadata"
+    },
+    {
+      "capability": "knowledge_search",
+      "source": "Chroma collection polytech_docs with 595 chunks and knowledge_base.txt",
+      "outcome": "Move searchable knowledge into Lovable Cloud and retrieve relevant context for answers",
+      "status": "in_progress",
+      "next_action": "Seed Cloud tables and implement Russian full-text retrieval"
+    },
+    {
+      "capability": "ai_provider",
+      "source": "OpenRouter chat completions using model openrouter/free",
+      "outcome": "Preserve OpenRouter for grounded answers",
+      "status": "pending_credential",
+      "next_action": "Request OPENROUTER_API_KEY securely before live verification"
+    },
+    {
+      "capability": "feedback_storage",
+      "source": "feedback_logs.txt file logger",
+      "outcome": "Store new ratings in Lovable Cloud with public submission and restricted raw-row access",
+      "status": "in_progress",
+      "next_action": "Create the feedback table and wire web and Telegram ratings"
+    },
+    {
+      "capability": "feedback_records",
+      "source": "No feedback_logs.txt export is included in the archive",
+      "outcome": "Import historical ratings if the user supplies the original log or a CSV/JSON export",
+      "status": "pending_records",
+      "next_action": "Request the original feedback log after the preview"
+    },
+    {
+      "capability": "auth_identities",
+      "source": "No standalone user accounts; Telegram supplies user IDs and names",
+      "outcome": "Keep Telegram identities in Telegram flows; no password account migration is required",
+      "status": "not_required",
+      "next_action": "None"
+    },
+    {
+      "capability": "authorization",
+      "source": "Telegram admin allowlist containing user ID 876899591",
+      "outcome": "Restrict /stats and /export to the same Telegram administrator by default",
+      "status": "in_progress",
+      "next_action": "Implement server-side admin checks"
+    },
+    {
+      "capability": "admin_statistics",
+      "source": "/stats command with ratings summary and problem questions",
+      "outcome": "Preserve the Telegram statistics report",
+      "status": "in_progress",
+      "next_action": "Implement and test the report"
+    },
+    {
+      "capability": "excel_export",
+      "source": "/export command creating statistics_report.xlsx with openpyxl",
+      "outcome": "Preserve Telegram XLSX export",
+      "status": "in_progress",
+      "next_action": "Implement and verify a generated workbook"
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "Telegram polling only; no HTTP endpoints",
+      "outcome": "Add a verified Telegram webhook and a public assistant endpoint that exposes no private data",
+      "status": "in_progress",
+      "next_action": "Implement endpoint checks and verify responses"
+    },
+    {
+      "capability": "secrets",
+      "source": "BOT_TOKEN and OPENROUTER_API_KEY; a new webhook secret is required",
+      "outcome": "Store credentials only in project secrets",
+      "status": "pending_credential",
+      "next_action": "Request required values securely immediately before verification"
+    },
+    {
+      "capability": "cutover",
+      "source": "Existing Telegram polling deployment",
+      "outcome": "Point the Telegram webhook at the new Cloud endpoint after credentials are available",
+      "status": "pending_cutover",
+      "next_action": "Set and verify the webhook; stop the old polling process before cutover"
+    },
+    {
+      "capability": "verification",
+      "source": "All detected capabilities",
+      "outcome": "Verify build, web routes, curated answers, search, feedback, export and safe provider paths",
+      "status": "in_progress",
+      "next_action": "Run build and runtime checks; leave live Telegram and OpenRouter checks pending until credentials are supplied"
+    }
+  ]
+}

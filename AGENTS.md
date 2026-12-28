@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Migrated assistant architecture
+
+- Use TanStack Start server functions and `src/routes/api/public/` for external calls; do not add Supabase Edge Functions to this project.
+- Keep the Telegram webhook thin and put shared assistant logic in `src/lib/`; both web and Telegram must use the same curated answers and document retrieval.
+- Keep knowledge fragments and feedback in Lovable Cloud rather than bundling the growing document corpus into server code.
