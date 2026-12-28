@@ -33,7 +33,7 @@ export function HomeHero() {
         <div>
           <div className="inline-flex items-center gap-2 rounded-full bg-primary-foreground/10 px-3 py-1.5 text-xs font-medium">
             <Sparkles className="size-3.5 text-accent" />
-            По официальным документам Мосполитеха
+            МОСКОВСКИЙ ПОЛИТЕХ — ЭТО ПО ЛЮБВИ
           </div>
           <h1 className="mt-6 max-w-3xl font-display text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
             Всё для уверенного старта в Политехе
@@ -64,14 +64,14 @@ export function HomeHero() {
           <div className="flex items-center gap-5 rounded-3xl bg-primary-foreground/10 p-5">
             <img
               src={guideLogo.url}
-              alt="Политех-Гид"
+              alt="Политех Гид"
               width={144}
               height={144}
               fetchPriority="high"
               className="size-28 shrink-0 object-contain sm:size-32"
             />
             <div className="min-w-0">
-              <p className="font-display text-lg font-bold">Политех-Гид</p>
+              <p className="font-display text-lg font-bold">Политех Гид</p>
               <p className="mt-2 text-sm leading-6 text-primary-foreground/70">Ваш робот-помощник по жизни в университете</p>
               <div className="mt-3 flex gap-1.5" aria-hidden="true">
                 <span className="size-2 rounded-full bg-accent" />
@@ -79,23 +79,6 @@ export function HomeHero() {
                 <span className="size-2 rounded-full bg-brand-blue" />
                 <span className="size-2 rounded-full bg-brand-green" />
               </div>
-            </div>
-          </div>
-          <div className="grid grid-cols-3 gap-3">
-            <div className="rounded-3xl bg-primary-foreground/10 p-4">
-              <div className="font-display text-2xl font-bold">37</div>
-              <div className="mt-1 text-xs leading-5 text-primary-foreground/65">готовых ответов</div>
-              <BookOpen className="mt-3 size-5 text-accent" />
-            </div>
-            <div className="rounded-3xl bg-primary-foreground/10 p-4">
-              <div className="font-display text-2xl font-bold">13</div>
-              <div className="mt-1 text-xs leading-5 text-primary-foreground/65">документов</div>
-              <FileText className="mt-3 size-5 text-brand-blue" />
-            </div>
-            <div className="rounded-3xl bg-primary-foreground/10 p-4">
-              <div className="font-display text-2xl font-bold">7</div>
-              <div className="mt-1 text-xs leading-5 text-primary-foreground/65">студенческих тем</div>
-              <Sparkles className="mt-3 size-5 text-brand-green" />
             </div>
           </div>
         </div>
