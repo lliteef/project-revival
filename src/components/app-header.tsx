@@ -17,7 +17,7 @@ export function AppHeader() {
             <img src={guideLogo.url} alt="" width={40} height={40} className="size-9 object-contain" />
           </span>
           <span className="min-w-0">
-            <span className="block font-display text-sm font-bold tracking-tight">Политех-Гид</span>
+            <span className="block font-display text-sm font-bold tracking-tight">Политех Гид</span>
             <span className="block text-xs text-muted-foreground">помощник первокурсника</span>
           </span>
         </Link>
