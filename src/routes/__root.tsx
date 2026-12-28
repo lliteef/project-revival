@@ -83,10 +83,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Политех-Гид — помощник первокурсника" },
+      { title: "Политех Гид — помощник первокурсника" },
       { name: "description", content: "Ответы первокурсникам Мосполитеха по официальным документам." },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Политех-Гид — помощник первокурсника" },
+      { name: "author", content: "261-366" },
+      { property: "og:title", content: "Политех Гид — помощник первокурсника" },
       { property: "og:description", content: "Готовые ответы и поиск по официальным документам Мосполитеха." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
