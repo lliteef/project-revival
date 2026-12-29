@@ -50,13 +50,13 @@ export function HomeHero() {
               Найти готовый ответ
               <ArrowDown className="size-4" />
             </a>
-            <Link
+            {/* <Link
               to="/documents"
               className="inline-flex items-center gap-2 rounded-2xl border border-primary-foreground/25 px-5 py-3 text-sm font-semibold transition-colors hover:bg-primary-foreground/10"
             >
               <FileText className="size-4" />
               Документы
-            </Link>
+            </Link>*/}
           </div>
         </div>
 
