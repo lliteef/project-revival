@@ -5,7 +5,7 @@ import guideLogo from "@/assets/gid-logo.png.asset.json";
 const navigation = [
   { to: "/", label: "Главная", icon: Home },
   { to: "/answers", label: "Все вопросы", icon: BookOpen },
-  { to: "/documents", label: "Документы", icon: FileText },
+  // { to: "/documents", label: "Документы", icon: FileText },
 ] as const;
 
 export function AppHeader() {
